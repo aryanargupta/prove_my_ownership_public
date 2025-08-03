@@ -1,0 +1,3 @@
+I have created this public repository to prove that I still can access this account via my local machine and have full rights to create, update, or delete private as well as public repositories.
+
+This commit aims to prove that as of today after raising my ticket via the account "Aryang22", I can still modify my repositories from my local machine, the fact of which serves as a strong proof of my ownership of this account. Any authority verifying this at the end of team GitHub, kindly consider this message in regards to my latest ticket.
